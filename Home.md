@@ -55,3 +55,8 @@ The input from the food classification output is “apple”, shown at the top. 
 I created a simple UI, any enhancements provided by Sandeep. <br><br>
 
 ## Review Analysis by Akhila Katta:
+In this section I have used Four square Api to retrieve some of the top useful reviews about a particular food and  made sentiment analysis for that top reviews  and displayed is positive or negative. And also displayed the most  rated places for that particular food.
+Sentiment analysis is done only on few of reviews and not on all the reviews provided by all the users so the sentiment analysis may change if all the reviews are considered.
+[[https://github.com/jbvx8/hackathon/blob/master/Documentation/Screenshots/review.PNG]]
+
+
