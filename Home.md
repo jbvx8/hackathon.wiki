@@ -20,6 +20,7 @@ For training, at step 199, the accuracy reached 100%.
 ![](https://github.com/jbvx8/hackathon/blob/master/Source/Hackathon/TensorFlow/Screenshot%20from%202017-04-16%2016-35-38.png)
 
 For identify food image, the result is (for an actual hamburger picture): 
+
 hamburger (score = 0.98475)
 sub (score = 0.01232)
 salad (score = 0.00293)
@@ -32,6 +33,7 @@ Testing image:
 ![](https://github.com/jbvx8/hackathon/blob/master/Source/Hackathon/TensorFlow/img_1205thumb.jpg)
 
 Food image categories screenshots:
+Salad:
 ![](https://github.com/jbvx8/hackathon/blob/master/Source/Hackathon/TensorFlow/Screenshot%20from%202017-04-16%2016-53-43.png)
 
 ![](https://github.com/jbvx8/hackathon/blob/master/Source/Hackathon/TensorFlow/Screenshot%20from%202017-04-16%2016-53-58.png)
