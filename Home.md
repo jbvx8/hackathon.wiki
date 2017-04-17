@@ -33,7 +33,7 @@ Testing image:
 ![](https://github.com/jbvx8/hackathon/blob/master/Source/Hackathon/TensorFlow/img_1205thumb.jpg)
 
 Food image categories screenshots:
-Salad:
+
 ![](https://github.com/jbvx8/hackathon/blob/master/Source/Hackathon/TensorFlow/Screenshot%20from%202017-04-16%2016-53-43.png)
 
 ![](https://github.com/jbvx8/hackathon/blob/master/Source/Hackathon/TensorFlow/Screenshot%20from%202017-04-16%2016-53-58.png)
