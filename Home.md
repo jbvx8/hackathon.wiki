@@ -34,10 +34,13 @@ Testing image:
 
 Food image categories screenshots:
 
+Salad, 83 pictures.
 ![](https://github.com/jbvx8/hackathon/blob/master/Source/Hackathon/TensorFlow/Screenshot%20from%202017-04-16%2016-53-43.png)
 
+Sub, 184 pictures.
 ![](https://github.com/jbvx8/hackathon/blob/master/Source/Hackathon/TensorFlow/Screenshot%20from%202017-04-16%2016-53-58.png)
 
+Hamburger, 44 pictures.
 ![](https://github.com/jbvx8/hackathon/blob/master/Source/Hackathon/TensorFlow/Screenshot%20from%202017-04-16%2016-54-09.png)
 
 
